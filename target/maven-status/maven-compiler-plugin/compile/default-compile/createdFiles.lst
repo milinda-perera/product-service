@@ -1,0 +1,5 @@
+com/milinda/mos/productservice/controller/ProductController.class
+com/milinda/mos/productservice/ProductServiceApplication.class
+com/milinda/mos/productservice/repository/ProductRepository.class
+com/milinda/mos/productservice/dto/ProductRequest.class
+com/milinda/mos/productservice/model/Product.class

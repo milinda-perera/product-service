@@ -1,0 +1,5 @@
+/home/milinda/Documents/projects/microService/MOS/product-service/src/main/java/com/milinda/mos/productservice/ProductServiceApplication.java
+/home/milinda/Documents/projects/microService/MOS/product-service/src/main/java/com/milinda/mos/productservice/model/Product.java
+/home/milinda/Documents/projects/microService/MOS/product-service/src/main/java/com/milinda/mos/productservice/controller/ProductController.java
+/home/milinda/Documents/projects/microService/MOS/product-service/src/main/java/com/milinda/mos/productservice/repository/ProductRepository.java
+/home/milinda/Documents/projects/microService/MOS/product-service/src/main/java/com/milinda/mos/productservice/dto/ProductRequest.java
